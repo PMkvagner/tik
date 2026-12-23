@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tikEditorRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tik_bg"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/tikTopBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/tik_ink">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp">
+
+            <ImageButton
+                android:id="@+id/closeButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="start|center_vertical"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_tik_icon_button"
+                android:contentDescription="@string/editor_close"
+                android:padding="13dp"
+                android:src="@drawable/ic_tik_close" />
+
+            <TextView
+                android:id="@+id/editorTopLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/pt_sans_narrow_bold"
+                android:letterSpacing="0.14"
+                android:text="@string/editor_top_existing"
+                android:textColor="@color/tik_white"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/pinButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_tik_icon_button"
+                    android:contentDescription="@string/pin_add"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_tik_pin"
+                    app:tint="@color/tik_topbar_icon" />
+
+                <ImageButton
+                    android:id="@+id/archiveButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="2dp"
+                    android:background="@drawable/bg_tik_icon_button"
+                    android:contentDescription="@string/archive_add"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_tik_archive"
+                    app:tint="@color/tik_topbar_icon" />
+            </LinearLayout>
+        </FrameLayout>
+    </FrameLayout>
+
+    <ScrollView
+        android:id="@+id/editorScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="12dp"
+                    android:fontFamily="@font/pt_sans_narrow_bold"
+                    android:letterSpacing="0.12"
+                    android:text="@string/color_label"
+                    android:textColor="@color/tik_muted"
+                    android:textSize="11sp" />
+
+                <View
+                    android:id="@+id/swatchYellow"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/tik_swatch_yellow"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_yellow"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/swatchCoral"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/tik_swatch_coral"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_coral"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/swatchSky"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/tik_swatch_sky"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_sky"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/swatchLilac"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/tik_swatch_lilac"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_lilac"
+                    android:focusable="true" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/noteSheet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="26dp"
+                android:paddingBottom="26dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pt_sans_narrow_bold"
+                    android:letterSpacing="0.12"
+                    android:text="@string/sheet_eyebrow"
+                    android:textColor="#99111111"
+                    android:textSize="11sp" />
+
+                <EditText
+                    android:id="@+id/titleEdit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:fontFamily="@font/russo_one_regular"
+                    android:hint="@string/title_hint"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:includeFontPadding="false"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:maxLines="4"
+                    android:padding="0dp"
+                    android:textColor="@color/tik_ink"
+                    android:textColorHint="#80111111"
+                    android:textSize="28sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="14dp"
+                    android:background="@color/tik_ink" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:fontFamily="@font/pt_sans_narrow_bold"
+                    android:letterSpacing="0.12"
+                    android:text="@string/items_label"
+                    android:textColor="#99111111"
+                    android:textSize="11sp" />
+
+                <LinearLayout
+                    android:id="@+id/itemsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/addItemButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_tik_add_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/pt_sans_narrow_bold"
+                    android:gravity="center"
+                    android:letterSpacing="0.06"
+                    android:minHeight="46dp"
+                    android:paddingStart="12dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="12dp"
+                    android:text="@string/add_item"
+                    android:textColor="@color/tik_add_text"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/deleteButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="18dp"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:drawablePadding="8dp"
+                android:focusable="true"
+                android:fontFamily="@font/pt_sans_narrow_bold"
+                android:gravity="center_vertical"
+                android:letterSpacing="0.08"
+                android:padding="12dp"
+                android:text="@string/delete_note"
+                android:textColor="@color/tik_danger"
+                android:textSize="12sp"
+                android:visibility="gone"
+                app:drawableStartCompat="@drawable/ic_tik_trash_dark" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/tik_bg"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/tik_ink" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ru.tik.notes.ui.StepProgressView
+                android:id="@+id/editorProgress"
+                android:layout_width="64dp"
+                android:layout_height="8dp" />
+
+            <TextView
+                android:id="@+id/progressLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="monospace"
+                android:textColor="@color/tik_ink"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/saveStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:fontFamily="@font/pt_sans_narrow_bold"
+                android:gravity="end"
+                android:letterSpacing="0.08"
+                android:maxLines="1"
+                android:text="@string/status_idle"
+                android:textColor="@color/tik_ink"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

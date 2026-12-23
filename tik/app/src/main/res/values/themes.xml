@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Tik" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/tik_ink</item>
+        <item name="colorPrimaryVariant">@color/tik_ink</item>
+        <item name="colorOnPrimary">@color/tik_lime</item>
+        <item name="colorSecondary">@color/tik_ink</item>
+        <item name="colorSecondaryVariant">@color/tik_ink</item>
+        <item name="colorOnSecondary">@color/tik_lime</item>
+        <item name="colorAccent">@color/tik_ink</item>
+        <item name="colorOnSurface">@color/tik_ink</item>
+        <item name="android:colorBackground">@color/tik_bg</item>
+        <item name="android:windowBackground">@color/tik_bg</item>
+        <item name="android:textColorPrimary">@color/tik_ink</item>
+        <item name="android:textColorSecondary">@color/tik_muted</item>
+        <item name="android:textColorHint">@color/tik_muted</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Tik.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Tik.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/tik_ink</item>
+        <item name="colorSurface">@color/tik_paper</item>
+        <item name="colorOnSurface">@color/tik_ink</item>
+        <item name="buttonBarPositiveButtonStyle">@style/TikDialogButton.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/TikDialogButton.Negative</item>
+        <item name="shapeAppearanceOverlay">@style/TikDialogShape</item>
+        <item name="android:fontFamily">@font/pt_sans_narrow_regular</item>
+    </style>
+
+    <style name="TikDialogShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+
+    <style name="TikDialogButton.Positive" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/pt_sans_narrow_bold</item>
+        <item name="android:textColor">@color/tik_ink</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="TikDialogButton.Negative" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/pt_sans_narrow_bold</item>
+        <item name="android:textColor">@color/tik_muted</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="Widget.Tik.Chip" parent="">
+        <item name="android:fontFamily">@font/pt_sans_narrow_bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/tik_chip_text</item>
+        <item name="android:background">@drawable/bg_tik_chip</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Tik.SolidButton" parent="">
+        <item name="android:fontFamily">@font/pt_sans_narrow_bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/tik_solid_button_text</item>
+        <item name="android:background">@drawable/bg_tik_button_solid</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+</resources>

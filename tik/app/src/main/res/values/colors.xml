@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tik_bg">#F2EFE7</color>
+    <color name="tik_paper">#FCFAF4</color>
+    <color name="tik_ink">#111111</color>
+    <color name="tik_muted">#64645E</color>
+    <color name="tik_lime">#C7F75A</color>
+    <color name="tik_lime_pressed">#B2E346</color>
+    <color name="tik_yellow">#FFD43B</color>
+    <color name="tik_coral">#FF8A75</color>
+    <color name="tik_sky">#8AD7FF</color>
+    <color name="tik_lilac">#CBBBFF</color>
+    <color name="tik_danger">#982217</color>
+    <color name="tik_chip_pressed">#E2DED4</color>
+    <color name="tik_white">#FFFFFF</color>
+    <color name="tik_transparent">#00000000</color>
+</resources>

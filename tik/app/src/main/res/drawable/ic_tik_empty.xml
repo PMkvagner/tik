@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="140dp"
+    android:viewportWidth="180"
+    android:viewportHeight="140">
+    <group
+        android:pivotX="90"
+        android:pivotY="70"
+        android:rotation="-8">
+        <path
+            android:fillColor="@color/tik_lime"
+            android:pathData="M32,28 H148 A10,10 0 0 1 158,38 V90 A10,10 0 0 1 148,100 H32 A10,10 0 0 1 22,90 V38 A10,10 0 0 1 32,28 Z"
+            android:strokeColor="@color/tik_ink"
+            android:strokeWidth="2.5" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M38,48 H104 M38,62 H88"
+            android:strokeColor="@color/tik_ink"
+            android:strokeLineCap="round"
+            android:strokeWidth="3" />
+    </group>
+    <group
+        android:pivotX="92"
+        android:pivotY="80"
+        android:rotation="4">
+        <path
+            android:fillColor="@color/tik_ink"
+            android:pathData="M45,51 H159 A12,12 0 0 1 171,63 V113 A12,12 0 0 1 159,125 H45 A12,12 0 0 1 33,113 V63 A12,12 0 0 1 45,51 Z" />
+        <path
+            android:fillColor="@color/tik_yellow"
+            android:pathData="M41,43 H155 A12,12 0 0 1 167,55 V105 A12,12 0 0 1 155,117 H41 A12,12 0 0 1 29,105 V55 A12,12 0 0 1 41,43 Z"
+            android:strokeColor="@color/tik_ink"
+            android:strokeWidth="2.5" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M48,63 H132 M48,78 H110 M48,93 H96"
+            android:strokeColor="@color/tik_ink"
+            android:strokeLineCap="round"
+            android:strokeWidth="4" />
+        <path
+            android:fillColor="@color/tik_ink"
+            android:pathData="M130,72 H150 A6,6 0 0 1 156,78 V94 A6,6 0 0 1 150,100 H130 A6,6 0 0 1 124,94 V78 A6,6 0 0 1 130,72 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M132,86 L138,92 L148,79"
+            android:strokeColor="@color/tik_lime"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="3" />
+    </group>
+</vector>

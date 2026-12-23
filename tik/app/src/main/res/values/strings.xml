@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ТИК</string>
+    <string name="header_eyebrow">ЗАМЕТКИ И СПИСКИ</string>
+    <string name="header_subtitle">Коротко. По делу. С галочками.</string>
+    <string name="ticker_empty">АКТИВНЫХ ЗАМЕТОК ПОКА НЕТ</string>
+    <string name="ticker_no_items">%1$s · ПУНКТОВ ПОКА НЕТ</string>
+    <string name="ticker_progress">%1$s · %2$s · ГОТОВО %3$d%%</string>
+    <string name="notes_one">%d заметка</string>
+    <string name="notes_few">%d заметки</string>
+    <string name="notes_many">%d заметок</string>
+    <string name="items_one">%d пункт</string>
+    <string name="items_few">%d пункта</string>
+    <string name="items_many">%d пунктов</string>
+    <string name="chip_active">АКТИВНЫЕ</string>
+    <string name="chip_archive">АРХИВ</string>
+    <string name="add_desc">Новая заметка</string>
+
+    <string name="empty_active_title">ЗДЕСЬ ПОКА ПУСТО</string>
+    <string name="empty_active_message">Доска ждёт первой заметки. Нажмите «+» сверху и запишите, что нужно сделать.</string>
+    <string name="empty_active_action">СОЗДАТЬ ЗАМЕТКУ</string>
+    <string name="empty_archive_title">АРХИВ ПУСТ</string>
+    <string name="empty_archive_message">Сюда попадут заметки, которые вы решите убрать с доски.</string>
+    <string name="empty_archive_action">К АКТИВНЫМ</string>
+
+    <string name="note_open_desc">Открыть заметку: %1$s</string>
+    <string name="note_no_items">ПУНКТОВ ПОКА НЕТ</string>
+    <string name="note_more_items">+ ещё %1$d</string>
+    <string name="note_pinned_desc">Закреплено</string>
+
+    <string name="color_label">ЦВЕТ</string>
+    <string name="color_yellow">Жёлтый</string>
+    <string name="color_coral">Коралловый</string>
+    <string name="color_sky">Голубой</string>
+    <string name="color_lilac">Сиреневый</string>
+
+    <string name="editor_top_new">НОВАЯ ЗАМЕТКА</string>
+    <string name="editor_top_existing">ЗАМЕТКА</string>
+    <string name="editor_close">Закрыть</string>
+    <string name="pin_add">Закрепить заметку</string>
+    <string name="pin_remove">Открепить заметку</string>
+    <string name="archive_add">Убрать в архив</string>
+    <string name="archive_remove">Вернуть из архива</string>
+    <string name="sheet_eyebrow">СПИСОК ДЕЛ</string>
+    <string name="title_hint">Что нужно сделать?</string>
+    <string name="items_label">ПУНКТЫ</string>
+    <string name="add_item">+  ДОБАВИТЬ ПУНКТ</string>
+    <string name="item_hint">Что сделать?</string>
+    <string name="item_check_on">Отметить выполненным</string>
+    <string name="item_check_off">Снять отметку</string>
+    <string name="item_remove">Удалить пункт</string>
+    <string name="delete_note">УДАЛИТЬ ЗАМЕТКУ</string>
+    <string name="progress_format">%1$d/%2$d</string>
+    <string name="status_saved">СОХРАНЕНО</string>
+    <string name="status_saving">СОХРАНЯЕМ…</string>
+    <string name="status_blank">ПУСТАЯ ЗАМЕТКА НЕ СОХРАНИТСЯ</string>
+    <string name="status_idle">АВТОСОХРАНЕНИЕ</string>
+    <string name="status_error">НЕ УДАЛОСЬ СОХРАНИТЬ</string>
+
+    <string name="delete_dialog_title">Удалить заметку?</string>
+    <string name="delete_dialog_message">Она исчезнет с этого устройства вместе со всеми пунктами. Восстановить её не получится.</string>
+    <string name="delete_confirm">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="toast_empty_deleted">Пустая заметка удалена</string>
+    <string name="toast_note_archived">Заметка в архиве</string>
+    <string name="toast_note_restored">Заметка возвращена на доску</string>
+</resources>

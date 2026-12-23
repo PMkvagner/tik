@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <ImageButton
+        android:id="@+id/itemCheck"
+        android:layout_width="44dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/item_check_on"
+        android:scaleType="centerInside"
+        android:src="@drawable/tik_checkbox" />
+
+    <EditText
+        android:id="@+id/itemText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@null"
+        android:fontFamily="@font/pt_sans_narrow_regular"
+        android:hint="@string/item_hint"
+        android:imeOptions="actionDone"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences|textMultiLine"
+        android:maxLines="4"
+        android:minHeight="48dp"
+        android:paddingStart="0dp"
+        android:paddingTop="11dp"
+        android:paddingEnd="4dp"
+        android:paddingBottom="11dp"
+        android:textColor="@color/tik_ink"
+        android:textColorHint="#80111111"
+        android:textSize="17sp" />
+
+    <ImageButton
+        android:id="@+id/itemRemove"
+        android:layout_width="40dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/item_remove"
+        android:padding="12dp"
+        android:src="@drawable/ic_tik_remove" />
+
+</LinearLayout>
